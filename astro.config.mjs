@@ -49,7 +49,7 @@ export default defineConfig({
 						],
 					},
 					{
-						label: 'Веселости',
+						label: 'Разное',
 						items: [
 							{ icon: "i-material-symbols:award-star-rounded", label: 'Достижения', slug: 'fun/achievements' },
 						],
