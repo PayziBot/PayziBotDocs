@@ -55,6 +55,14 @@ export default defineConfig({
 							{ icon: "i-material-symbols:h-plus-mobiledata-badge-outline-rounded", label: 'Переменные', slug: 'other/variables' },
 						],
 					},
+					{
+						label: 'Гайды',
+						items: [
+							{ icon: "i-material-symbols:chat-rounded", label: 'Приветственные сообщения', slug: 'guides/welcome' },
+							{ icon: "i-material-symbols:chat-error-rounded", label: 'Прощальные сообщения', slug: 'guides/goodbye' },
+							{ icon: "i-material-symbols:stars-2-rounded", label: 'Звездная доска', slug: 'guides/starboard' },
+						],
+					},
 				],
 			}
 		}),
