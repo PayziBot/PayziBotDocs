@@ -51,7 +51,8 @@ export default defineConfig({
 					{
 						label: 'Разное',
 						items: [
-							{ icon: "i-material-symbols:award-star-rounded", label: 'Достижения', slug: 'fun/achievements' },
+							{ icon: "i-material-symbols:award-star-rounded", label: 'Достижения', slug: 'other/achievements' },
+							{ icon: "i-material-symbols:h-plus-mobiledata-badge-outline-rounded", label: 'Переменные', slug: 'other/variables' },
 						],
 					},
 				],
