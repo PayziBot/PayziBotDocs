@@ -49,18 +49,22 @@ export default defineConfig({
 						],
 					},
 					{
-						label: 'Разное',
-						items: [
-							{ icon: "i-material-symbols:award-star-rounded", label: 'Достижения', slug: 'other/achievements' },
-							{ icon: "i-material-symbols:h-plus-mobiledata-badge-outline-rounded", label: 'Переменные', slug: 'other/variables' },
-						],
-					},
-					{
 						label: 'Гайды',
 						items: [
 							{ icon: "i-material-symbols:chat-rounded", label: 'Приветственные сообщения', slug: 'guides/welcome' },
 							{ icon: "i-material-symbols:chat-error-rounded", label: 'Прощальные сообщения', slug: 'guides/goodbye' },
 							{ icon: "i-material-symbols:stars-2-rounded", label: 'Звездная доска', slug: 'guides/starboard' },
+							{ icon: "i-material-symbols:badge-outline-rounded", label: 'Роли за реакции', slug: 'guides/rr' },
+							{ icon: "i-material-symbols:add-reaction-outline-rounded", label: 'Автореакции', slug: 'guides/autoreact' },
+							{ icon: "i-material-symbols:article-shortcut-outline-rounded", label: 'Автопубликации', slug: 'guides/autopublish' },
+						],
+					},
+					{
+						label: 'Разное',
+						items: [
+							{ icon: "i-material-symbols:award-star-rounded", label: 'Достижения', slug: 'other/achievements' },
+							{ icon: "i-material-symbols:h-plus-mobiledata-badge-outline-rounded", label: 'Переменные', slug: 'other/variables' },
+							{ icon: "i-material-symbols:indeterminate-check-box-outline-rounded", label: 'Получение ID сообщения', slug: 'other/getid' },
 						],
 					},
 				],
