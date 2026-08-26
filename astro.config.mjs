@@ -57,6 +57,7 @@ export default defineConfig({
 							{ icon: "i-material-symbols:badge-outline-rounded", label: 'Роли за реакции', slug: 'guides/rr' },
 							{ icon: "i-material-symbols:add-reaction-outline-rounded", label: 'Автореакции', slug: 'guides/autoreact' },
 							{ icon: "i-material-symbols:article-shortcut-outline-rounded", label: 'Автопубликации', slug: 'guides/autopublish' },
+							{ icon: "i-material-symbols:rocket-launch-outline-rounded", label: 'Система уровней', slug: 'guides/levels' },
 						],
 					},
 					{
